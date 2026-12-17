@@ -1,12 +1,11 @@
 # Reading Facts
-Encouraging users to read more to improve their quality of life through reading stats. 
 
-Setting daily goals will help improve literacy, mental health, self-esteem, lower stress, and improve rest using the program written in Python.
+A Python command-line exercise that turns daily reading minutes into a personal reading estimate. The program asks about age, time spent reading and preferred time of day.
 
-The program will allow the user to input their age and the amount of time they have resourced to enjoy leisure reading. 
-The program will return statistics that will show their words per minute average, while displaying statistical integers reflecting a percentage on rest improvement and stress reduction.
+## Try it
 
-All of the information needed to create the formulas to return accurate information will be sited from -
+Run `python reading.py` with Python 3 from the project root. On Windows, `py reading.py` also works with the Python launcher. Enter 30 for age, 20 for minutes and `night` for the time of day. Answer the follow-up with `y` or `n`.
 
-‘http://www.crossrivertherapy.com/research/reading-statistics’ .
+## Follow the logic
 
+In [reading.py](reading.py), start with `user` for input handling, then inspect `words_read` and `user_ranking`. Try changing the number of minutes while holding the other answers constant. The estimates depend on the script’s assumptions about reading speed.
